@@ -1,4 +1,4 @@
-import math
+# figuras/cuadrado.py
 from interfaces.figura import Figura
 
 class Cuadrado(Figura):

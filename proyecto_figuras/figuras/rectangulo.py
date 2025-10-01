@@ -1,9 +1,10 @@
+# figuras/rectangulo.py
 from interfaces.figura import Figura
 
 class Rectangulo(Figura):
     def __init__(self, base: float, altura: float):
         if base <= 0 or altura <= 0:
-            raise ValueError("Base y altura deben ser positivos.")
+            raise ValueError("Base y altura deben ser valores positivos.")
         self.base = base
         self.altura = altura
 

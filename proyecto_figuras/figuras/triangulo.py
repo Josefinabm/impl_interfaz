@@ -1,19 +1,18 @@
+# figuras/triangulo.py
+import math
 from interfaces.figura import Figura
 
 class Triangulo(Figura):
-    def __init__(self, base: float, altura: float, lado1: float, lado2: float):
-        if min(base, altura, lado1, lado2) <= 0:
-            raise ValueError("Todos los lados deben ser positivos.")
-        self.base = base
-        self.altura = altura
-        self.lado1 = lado1
-        self.lado2 = lado2
+    def __init__(self, lado: float):
+        if lado <= 0:
+            raise ValueError("El lado debe ser un valor positivo.")
+        self.lado = lado
 
     def calcular_perimetro(self) -> float:
-        return self.base + self.lado1 + self.lado2
+        return 3 * self.lado
 
     def calcular_area(self) -> float:
-        return 0.5 * self.base * self.altura
+        return (math.sqrt(3) / 4) * self.lado ** 2
 
     def obtener_nombre(self) -> str:
         return "Triángulo"
